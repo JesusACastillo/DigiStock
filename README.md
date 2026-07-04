@@ -1,59 +1,86 @@
-# Mazttek
+# DigiStock
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.1.
+Aplicación web desarrollada por Mazttek para presentar DigiStock, una propuesta orientada a la gestión de inventario y soluciones empresariales. El repositorio contiene el código fuente Angular; la versión compilada se publica desde la rama `gh-pages`.
 
-## Development server
+## Demo
 
-To start a local development server, run:
+[Ver aplicación publicada](https://jesusacastillo.github.io/DigiStock/)
 
-```bash
-ng serve
-```
+## Funcionalidades
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Presentación del producto DigiStock y sus características.
+- Secciones corporativas de productos, misión, visión, valores y equipo.
+- Planes y precios presentados mediante componentes reutilizables.
+- Navegación responsiva con páginas y rutas independientes.
+- Animaciones de entrada y página personalizada para rutas inexistentes.
 
-## Code scaffolding
+## Tecnologías
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Angular 21 y TypeScript.
+- Angular Material y Angular CDK.
+- RxJS.
+- Font Awesome y Material Icons.
+- AOS para animaciones.
+- Vitest para pruebas.
+- GitHub Pages para despliegue.
 
-```bash
-ng generate component component-name
-```
+## Instalación
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Requisitos
 
-```bash
-ng generate --help
-```
+- Node.js compatible con Angular 21.
+- npm 11 o una versión compatible con el archivo de bloqueo.
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### Desarrollo local
 
 ```bash
-ng test
+git clone https://github.com/JesusACastillo/DigiStock.git
+cd DigiStock
+npm ci
+npm start
 ```
 
-## Running end-to-end tests
+Abre `http://localhost:4200` en el navegador. El servidor recargará la aplicación cuando detecte cambios.
 
-For end-to-end (e2e) testing, run:
+### Pruebas y build
 
 ```bash
-ng e2e
+npm test
+npm run build
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+El build de producción se genera dentro de `dist/`.
 
-## Additional Resources
+## Capturas
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### Identidad de DigiStock
+
+![DigiStock](public/images/DigiStock.png)
+
+### Sitio corporativo
+
+![Vista del sitio](public/images/site.jpg)
+
+## Estructura
+
+```text
+DigiStock/
+├── public/                 # Imágenes y recursos públicos
+├── src/app/pages/          # Páginas y módulos funcionales
+├── src/app/shared/         # Encabezados, pies y elementos compartidos
+├── src/main.ts             # Punto de entrada
+├── angular.json            # Configuración de Angular
+└── package.json            # Scripts y dependencias
+```
+
+## Mejoras futuras
+
+- Conectar los módulos de inventario con un backend documentado.
+- Añadir pruebas de componentes y flujos críticos.
+- Automatizar pruebas y despliegue mediante GitHub Actions.
+- Eliminar artefactos y registros de build versionados.
+- Ampliar la documentación con arquitectura y decisiones técnicas.
+
+## Autor
+
+**Jesús Castillo** — [GitHub](https://github.com/JesusACastillo)
