@@ -1,0 +1,17 @@
+# Source project dependencies and build cache
+node_modules/
+.angular/
+.cache/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Editors, logs and operating systems
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
